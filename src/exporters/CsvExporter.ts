@@ -12,7 +12,7 @@ export class CsvExporter extends DataExporter {
   }
 
   protected save(): void {
-    const outputPath = "./output/users.csv";
+    const outputPath = "./dist/users.csv";
     const dir = dirname(outputPath);
     if (!existsSync(dir)) {
       mkdirSync(dir, { recursive: true });

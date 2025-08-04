@@ -22,7 +22,7 @@ export class XmlExporter extends DataExporter {
   }
 
   protected save(): void {
-    const outputPath = "./output/users.xml";
+    const outputPath = "./dist/users.xml";
     const dir = dirname(outputPath);
     if (!existsSync(dir)) {
       mkdirSync(dir, { recursive: true });

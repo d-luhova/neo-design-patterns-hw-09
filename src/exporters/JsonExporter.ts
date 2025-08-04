@@ -8,7 +8,7 @@ export class JsonExporter extends DataExporter {
   }
 
   protected save(): void {
-    const outputPath = "./output/users.json";
+    const outputPath = "./dist/users.json";
     const dir = dirname(outputPath);
     if (!existsSync(dir)) {
       mkdirSync(dir, { recursive: true });
